@@ -1,0 +1,48 @@
+@extends('layouts.app')
+@section('content')
+    <div class="container">
+        <div class="col-md-12 text-center">
+            <h2>PTO Request</h2>
+        </div>
+        <form action="/process_pto" method="POST">
+            @csrf
+            <div class="col-md-12">
+                <div class="row">
+                    <div class="col-md-4">
+                        <label for="type_of_pto">Type of PTO:</label>
+                        <select type="text" name="type_of_pto" class="form-control" required="required" autocomplete="off">
+                            <option value="">Please Select...</option>
+                            <option value="PTO">PTO</option>
+                            <option value="Floating Holiday">Floating Holiday</option>
+                            <option value="Pay in lieu">Pay in lieu</option>
+                        </select>
+                    </div>
+                    <div class="col-md-4">
+                        <label for="employee_number">Employee number:</label>
+                        <input type="text" name="employee_number" class="form-control" required="required" autocomplete="off">
+                    </div>
+                    <div class="col-md-4">
+                        <label for="employee_name">Employee name:</label>
+                        <input type="text" name="employee_name" class="form-control" required="required" autocomplete="off">
+                    </div>
+                    <div class="col-md-4">
+                        <label for="number_of_hours_requested">Number of days requested:</label>
+                        <input type="text" name="number_of_hours_requested" class="form-control" required="required" autocomplete="off">
+                    </div>
+                    <div class="col-md-4">
+                        <label for="what_check_date">Check date:</label>
+                        <input type="text" id="datepicker" name="what_check_date" class="form-control" required="required" autocomplete="off">
+                    </div>
+                    <div class="offset-md-4 col-md-4 pt-4">
+                        <button class="btn btn-primary btn-block" type="submit"><i class="fa fa-check"></i> Submit Request</button>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+    <script>
+        $('#datepicker').datepicker({
+            uiLibrary: 'bootstrap4'
+        });
+    </script>
+@endsection

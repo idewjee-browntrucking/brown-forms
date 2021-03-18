@@ -1,0 +1,573 @@
+/* Hot fixes */
+
+/* 
+to fix: 
+    add vertical space between home page sections 
+*/
+
+.home-page-solutions-container,
+.home-page-benefits-container,
+.home-page-news-container,
+.home-page-apply-container {
+  margin-top: 5em;
+}
+
+/* 
+to fix: 
+    home-page-solutions* hero breaking out in desktop
+*/
+
+.home-page-solutions-grid {
+  width: 100%;
+}
+
+.home-page-solutions-hero {
+  max-width: 100%;
+}
+
+/* 
+to fix: 
+    1. home-page-solutions-container grid escaping the boundaries 
+    horizontally
+    2. should also fix some IE 11 issues that are coming out of QA 
+*/
+
+/*.img-grid {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 1fr 1fr;
+  grid-template-columns: 1fr 1fr;
+  color: hsl(0, 0%, 100%);
+}*/
+
+.img-grid-text-cell,
+.img-grid-cell {
+    width: 100%;
+    height: 443px;
+}
+
+/*.img-grid-cell {
+    width: 100%;
+}*/
+
+/* 
+to fix: 
+    home-page-solutions-container grid text spacing
+*/
+
+.img-grid-text-cell,
+.img-grid-text-cell:first-of-type {
+  padding: 8em 2em 2em;
+}
+
+/* 
+to fix: 
+    home-page-news-container image tiling
+*/
+
+.news-and-events-featured {
+  background-repeat: no-repeat;
+}
+
+/* 
+to fix: 
+    home-page-news-container text spacing for the first 2 heroes
+*/
+
+.home-page-news-hero-cell {
+  padding: 20em 4em;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* 
+to fix: 
+    home-page-apply-container text spacing
+*/
+
+.home-page-apply-container h2 {
+  font-size: 30px;
+  margin-bottom: 0.85em;
+}
+
+/* 
+to fix: 
+    home-page-apply-container link spacing
+*/
+
+.img-grid-cell-text {
+  font-size: 16px;
+}
+
+.news-and-events-link,
+.home-page-solutions-grid.trucking .img-grid-cell-link {
+    margin-top: 23px;
+    font-size: 85%;
+    float: right;
+}
+
+/* 
+to fix: 
+    division pages text spacing
+*/
+
+.callout-container,
+.text-grid-cell {
+  padding: 2.5em 1.5em;
+}
+
+/* 
+to fix: 
+    global footer nav
+*/
+
+.footer-nav-container {
+  display: flex;
+  padding-top: 1.9em;
+  padding-bottom: 1.5em;
+  justify-content: center;
+  width: 100%;
+}
+
+.footer-nav-item {
+  padding: 0 1em;
+}
+
+.footer-nav-item a {
+  text-decoration: none;
+}
+.social-container {
+  padding: 0;
+}
+
+.social-link.twitter,
+.social-link.facebook,
+.social-link.linkedIn {
+  width: 25px;
+  height: 25px;
+}
+
+p.copyright {
+  padding: 0 1em;
+  text-align: center;
+}
+
+/* 
+to fix: 
+   about us columns layout
+*/
+.sub-grid-container {
+  padding: 0;
+  display: -ms-grid;
+  display: grid;
+}
+
+.sub-grid-cell {
+  padding: 2.5em 1.5em;
+}
+
+/* 
+to fix: 
+   BIL-18 header gets lost on homepage
+
+*/
+
+.global-header-width-container.menu-fixed {
+  z-index: 2;
+}
+
+/* 
+to fix: 
+   BIL-20 IE11 layout issues
+
+*/
+
+.text-grid {
+  display: -ms-grid;
+  display: grid;
+
+  -ms-grid-columns: 1fr 1fr 1fr;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.careers-grid {
+  -ms-grid-columns: 1fr 2fr 1fr;
+  grid-template-columns: 1fr 2fr 1fr;
+}
+
+.home-page-img-container {
+  width: 100%;
+  height: 100%;
+}
+
+/* 
+to fix: 
+   BIL-32 locations page 
+   1. spacing issues
+   2. down arrow in select 
+
+*/
+
+.map-legend-list {
+  margin-bottom: 2em;
+}
+
+select.state-selector {
+  background-image: url(img/arrow-down-red.png);
+  background-attachment: scroll;
+  background-position: 90% center;
+  background-repeat: no-repeat;
+  background-size: 20px 10px;
+}
+
+/* 
+to fix: 
+   BIL-42 Warehousing copy
+
+*/
+
+.text-grid-cell ul {
+  list-style: disc;
+  margin: 1em;
+}
+
+.text-grid-cell strong {
+  font-weight: 900;
+}
+
+/* 
+to fix: 
+   IE Issues
+
+*/
+
+/* home page */
+.home-page-solutions-info-container {
+  -ms-grid-column: 1;
+}
+
+.home-page-solutions-hero {
+  -ms-grid-column: 2;
+}
+
+.solutions-tab:nth-of-type(1) {
+  -ms-grid-column: 1;
+}
+
+.solutions-tab:nth-of-type(2) {
+  -ms-grid-column: 2;
+}
+
+.solutions-tab:nth-of-type(3) {
+  -ms-grid-column: 3;
+}
+
+.solutions-tab:nth-of-type(4) {
+  -ms-grid-column: 4;
+}
+
+.img-grid-order:nth-child(1) {
+  -ms-grid-column: 1;
+  -ms-grid-row: 1;
+}
+
+.img-grid-order:nth-child(2) {
+  -ms-grid-column: 2;
+  -ms-grid-row: 1;
+}
+
+.img-grid-order:nth-child(3) {
+  -ms-grid-column: 2;
+  -ms-grid-row: 2;
+}
+
+.img-grid-order:nth-child(4) {
+  -ms-grid-column: 1;
+  -ms-grid-row: 2;
+}
+
+.img-grid-order:nth-child(5) {
+  -ms-grid-column: 1;
+  -ms-grid-row: 3;
+}
+
+.img-grid-order:nth-child(6) {
+  -ms-grid-column: 2;
+  -ms-grid-row: 3;
+}
+
+.img-grid-order:nth-child(7) {
+  -ms-grid-column: 2;
+  -ms-grid-row: 4;
+}
+
+.img-grid-order:nth-child(8) {
+  -ms-grid-column: 1;
+  -ms-grid-row: 4;
+}
+
+.img-grid-order.event-order:nth-child(1) {
+  -ms-grid-column: 2;
+}
+
+.img-grid-order.event-order:nth-child(2) {
+  -ms-grid-column: 1;
+}
+
+.img-grid-order.event-order:nth-child(3) {
+  -ms-grid-column: 1;
+  -ms-grid-row: 2;
+}
+
+.img-grid-order.event-order:nth-child(4) {
+  -ms-grid-column: 2;
+  -ms-grid-row: 2;
+}
+
+.detail-row-content .img-grid-order:nth-child(2n+1) {
+    -ms-grid-column: 1;
+}
+
+.detail-row-content .img-grid-order:nth-child(2n) {
+    -ms-grid-column: 2;
+}
+
+
+.apply-text-container {
+    -ms-grid-column: 2;
+}
+
+/* solutions/trucking */
+
+.text-grid-cell:nth-of-type(1) {
+  -ms-grid-column: 1;
+}
+
+.text-grid-cell:nth-of-type(2) {
+  -ms-grid-column: 2;
+}
+
+.text-grid-cell:nth-of-type(3) {
+  -ms-grid-column: 3;
+}
+
+/* .news & events main */
+.onecolumn {
+  -ms-grid-column: 1fr;
+}
+
+.news-and-events-grid-item:nth-child(2n+1) {
+    -ms-grid-column: 1;
+}
+
+.news-and-events-grid-item:nth-child(2n) {
+    -ms-grid-column: 2;
+}
+
+.home-page-news-hero-cell:nth-of-type(1) {
+  -ms-grid-column: 1;
+}
+
+.home-page-news-hero-cell:nth-of-type(2) {
+  -ms-grid-column: 2;
+}
+
+/*.home-page-news-container .news-and-events-grid-item:nth-of-type(1) {
+  -ms-grid-column: 1;
+  -ms-grid-row: 1;
+}
+
+.home-page-news-container .news-and-events-grid-item:nth-of-type(2) {
+  -ms-grid-column: 1;
+  -ms-grid-row: 2;
+}
+
+.home-page-news-container .news-and-events-grid-item:nth-of-type(3) {
+  -ms-grid-column: 1;
+  -ms-grid-row: 3;
+}
+
+.home-page-news-container .news-and-events-grid-item:nth-of-type(4) {
+  -ms-grid-column: 1;
+  -ms-grid-row: 4;
+}*/
+
+.home-page-apply-container img {
+  -ms-grid-column: 1;
+}
+
+.apply-text-container {
+  -ms-grid-column: 2;
+}
+
+/* ie11 fixes contact us page */
+.form-container {
+  -ms-grid-column: 1;
+}
+
+.contact-options-container {
+  -ms-grid-column: 2;
+}
+
+/* ie11 fixes multiple pages */
+
+.text-grid-cell:nth-of-type(1) {
+  -ms-grid-column: 1;
+}
+
+.text-grid-cell:nth-of-type(2) {
+  -ms-grid-column: 2;
+}
+
+.text-grid-cell:nth-of-type(3) {
+  -ms-grid-column: 3;
+}
+
+/* about us ie11 fixes */
+
+.sub-grid-container {
+  -ms-grid-rows: 1fr 1fr;
+}
+
+.sub-grid-cell:nth-of-type(1) {
+  -ms-grid-column: 1;
+  -ms-grid-row: 1;
+}
+
+.sub-grid-cell:nth-of-type(2) {
+  -ms-grid-column: 1;
+  -ms-grid-row: 2;
+}
+
+ul.career-locations-states-list {
+  list-style: none;
+  margin: 0;
+}
+
+/* starting to work on topnav */
+
+.no-scroll {
+  height: 100vh;
+  overflow-y: hidden;
+  position: fixed;
+  z-index: -1;
+}
+
+.top-level-nav-item {
+  line-height: 18px;
+  text-align: left;
+}
+
+/* home page fix */
+
+.home-page-apply-container img {
+  height: 445px;
+}
+
+/* BIL 25 learn more link clipped */
+
+.news-and-events-grid-item {
+  /*padding-bottom: 3em;*/
+}
+
+/*  BIL-17 add some space between content and global footer */
+
+.our-solutions-grid {
+  margin-bottom: 5em;
+}
+
+/* BIL-76 top nav */
+
+.global-header-width-container {
+  position: fixed;
+  width: 100%;
+  max-width: 1309px;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 0;
+  z-index: 2;
+}
+
+.hero-container {
+  flex-direction: column-reverse;
+}
+
+/* BIL-26 and BIL-66 landscape mode menu probs */
+body.nav-open {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body.nav-open .global-header-width-container {
+  position: absolute;
+}
+
+/* BIL-32 */
+
+select.state-selector {
+  min-width: 18em;
+}
+
+.cities-container {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.city-container {
+  flex-basis: 33%;
+}
+
+.city-container a {
+  font-size: 85%;
+  text-decoration: none;
+}
+
+/* BIL 12  */
+/* red cta no borders */
+.submit-btn,
+submit.btn-primary,
+input[type="submit"].btn.primary {
+  border: 0 none;
+}
+/* careers page blue text */
+.career-job-title,
+.career-job-description {
+  color: blue-text;
+}
+/* home page about us section text to move up */
+.home-page-benefits-container .img-grid-text-cell {
+  padding: 2em 2em 8em;
+}
+
+.img-grid-cell-link {
+  font-size: 85%;
+}
+
+.apply-now-button,
+.career-job-call-to-action {
+  font-size: 11px;
+  text-align: center;
+  text-decoration: none;
+  color: hsl(0, 0%, 100%);
+  background-color: hsl(358, 73%, 47%);
+  width: 100px;
+  padding: 12px;
+  margin-top: 6px;
+}
+
+.apply-now-button:nth-child(2),
+.career-job-call-to-action:nth-child(2) {
+  margin-left: 2em;
+}
+
+.apply-now-button:hover,
+.career-job-call-to-action:hover {
+  color: hsl(0, 0%, 100%);
+}
+
+button.submit-btn.red.apply-now-button {
+  margin-left: 2em;
+  text-transform: capitalize;
+  float: right;
+  font-size: 11px;
+}

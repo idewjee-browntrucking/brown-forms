@@ -1,0 +1,461 @@
+ul.top-level-nav-container li,
+.hero-container .hero-header {
+    text-transform: uppercase;
+    z-index: 3;
+}
+
+ul.home-page-solutions-tabs-list .solutions-tab a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.text-grid-cell h2,
+.callout-content-container h2 {
+    font-size: 19px;
+    font-weight: 800;
+    margin-bottom: 16px;
+}
+
+.text-grid-cell p {
+    font-size: 16px;
+}
+
+.grey {
+    background-color: hsl(0, 0%, 45%) !important;
+}
+
+.footer .top-level-nav-item {
+    margin-left: 50px;
+    display: flex;
+    align-items: center;
+}
+
+    .footer .top-level-nav-item a {
+        text-decoration: none;
+    }
+/*******TODO: udpate main css file with styles above*****/
+.career-job-description ul {
+    list-style: disc;
+}
+
+    .career-job-description ul li {
+        padding: 2.5% 0;
+    }
+
+.selected-state {
+    text-transform: uppercase;
+}
+
+.career-location-job {
+    cursor: pointer;
+}
+
+.career-location-state {
+    text-transform: uppercase;
+}
+
+body {
+    width: 100%;
+    text-align: center;
+}
+
+.screen-container {
+    text-align: left;
+    /* move content up and under topnav menu */
+    transform: translateY(-80px);
+}
+
+.global-header-width-container.menu-fixed,
+.screen-container {
+    max-width: 1309px;
+    margin: 0px auto;
+}
+
+.home-page-img-container {
+    background-size: cover;
+    width: unset;
+}
+
+.global-header-width-container.menu-fixed {
+    position: fixed;
+    max-width: 1365px;
+    width: 100%;
+}
+
+.global-header-height-holder {
+    height: 80px;
+}
+/*******END TODO*****/
+.onecolumn {
+    grid-template-columns: repeat(1, 1fr);
+}
+
+    .onecolumn .news-and-events-grid-item {
+        padding-left: 4%;
+    }
+
+.news-and-events-grid-item {
+    height: auto;
+    /*padding-bottom: 3%;*/
+}
+
+/***********Remove Umbraco Form default styles*/
+/*label.umbraco-forms-label {
+    font-weight: unset !important;
+    display: block !important;
+    background: unset !important;
+}*/
+
+/*.umbraco-forms-field input.text, .umbraco-forms-field textarea{
+    max-width: unset !important;
+}*/
+
+/***********Umbraco Form Contacu Us Styles************/
+
+.umbraco-forms-page {
+    display: flex;
+    flex-direction: column;
+    padding: 5% 10%;
+}
+
+    .umbraco-forms-page.careers-form {
+        display: flex;
+        flex-direction: column;
+        padding: 0%;
+    }
+
+    .umbraco-forms-page select {
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+        border-radius: 0;
+        border-color: hsl(0, 0%, 93%);
+        margin: 0px 0px 12px 0px !important;
+    }
+
+    .umbraco-forms-page select,
+    .umbraco-forms-page textarea {
+        margin-bottom: 1px !important;
+        padding: 6px;
+        width: 100% !important;
+    }
+
+    .umbraco-forms-page input {
+        /*border: unset !important;*/
+        margin-bottom: 0px;
+        padding: 6px;
+        width: 100% !important;
+    }
+
+    .umbraco-forms-page textarea {
+        border-color: hsl(0, 0%, 93%);
+    }
+
+    .umbraco-forms-page label {
+        margin-top: 12px;
+        margin-bottom: 12px;
+    }
+
+    .umbraco-forms-page .umbraco-forms-navigation input {
+        width: 100px !important;
+        padding: 12px;
+        align-self: center;
+        color: white;
+        margin-top: 6px;
+        background-color: hsl(358, 73%, 47%);
+        text-align: center;
+        transform: translateX(-50%);
+        left: 50%;
+        position: relative;
+    }
+
+    .umbraco-forms-page .contact-options-container {
+        padding: 15% 10%;
+    }
+
+.umbraco-forms-indicator {
+    color: hsl(358, 73%, 47%);
+    position: absolute;    
+    padding: 9px 6px 0px;
+    left: -16px;
+    font-size: 21px;
+    top: 12px;
+}
+
+.umbraco-forms-field {
+    margin-bottom: 13px;
+}
+
+section.career-recruitment-info {
+    margin-top: 58px;
+}
+
+    section.career-recruitment-info span {
+        margin-bottom: 10px;
+    }
+
+        section.career-recruitment-info span a.email {
+            color: #fff;
+        }
+
+.thank-you .form-container.light-grey {
+    padding: 40px;
+}
+
+.submit-btn {
+    cursor: pointer;
+}
+
+    .submit-btn.customer-portal {
+        float: right;
+        width: 125px;
+        font-size: 11px;
+        text-decoration: none;
+        text-align: center;
+    }
+
+        .submit-btn.customer-portal:hover {
+            color: #fff;
+        }
+
+.bg-opacity {
+    position: absolute;
+    width: 100%;
+    background-color: rgba(0, 0, 0, .60);
+    height: 100%;
+    z-index: 2;
+}
+
+.detail-row h2.home-page-benefits-header {
+    font-weight: 800;
+    margin-bottom: 2em;
+    text-align: left;
+    letter-spacing: 0px;
+    color: #282A68;
+    opacity: 1;
+    text-transform: uppercase;
+    margin-top: 0px;
+    font-size: 28px;
+    line-height: 120%;
+}
+
+.detail-row .border-left {
+    border-left: 4px solid #4d4e566b;
+    padding-left: 20px;
+}
+
+    .detail-row .border-left p {
+        margin: 0px;
+    }
+
+/*.detail-row .middle-align {
+    margin-top: 22%;
+}*/
+
+
+
+.detail-row-content p.img-grid-cell-text {
+    font-size: 21px;
+    color: #4D4E56;
+    opacity: 0.8;
+    margin-bottom: 50px;
+}
+
+.detail-row .quotes {
+    margin-top: 6.25%;
+}
+
+/*p.quote ~ p,*/
+.detail-row .quote {
+    margin: 0px;
+    font-size: 21px;
+    text-align: left;
+    opacity: 0.8;
+    font-style: italic;
+}
+
+q.quote::before, q.quote::after {
+    font-size: 108px;
+    font-style: italic;
+    color: #4D4E56;
+    opacity: 0.4;
+    position: absolute;
+}
+
+q.quote::before {
+    content: open-quote;
+    top: -6px;
+    left: 0px;
+}
+
+q.quote::after {
+    content: close-quote;
+    right: 59px;
+    top: 119px;
+}
+
+
+.detail-row-content blockquote::before, .detail-row-content blockquote::after {
+    font-size: 108px;
+    font-style: italic;
+    color: #4D4E56;
+    opacity: 0.4;
+    position: absolute;
+}
+
+.detail-row-content blockquote::before {
+    content: open-quote;
+    top: -24px;
+    left: -3px;
+}
+
+.detail-row-content blockquote::after {
+    content: close-quote;
+    left: 86%;
+    /*top: 27%;*/
+}
+
+.detail-row-content blockquote p.img-grid-cell-text {
+    margin: 0px;
+    font-size: 21px;
+    text-align: left;
+    color: #7c7d82;
+    font-style: italic;
+    line-height: 130%;
+}
+
+.two-cols {
+    width: 50%;
+}
+
+.grid-item-text {
+    color: #ffffff;
+    height: 149px;
+    padding: 1em;
+}
+
+    .grid-item-text.trucking {
+        background-color: hsl(239, 44%, 29%);
+    }
+
+    .grid-item-text.warehousing {
+        background-color: hsl(6, 65%, 28%);
+    }
+
+    .grid-item-text.maintenance {
+        background-color: hsl(21, 78%, 53%);
+    }
+
+    .grid-item-text.brokerage {
+        background-color: hsl(130, 42%, 38%);
+    }
+
+    .grid-item-text.aviation {
+        background-color: #7e56c6;
+    }
+
+    .grid-item-text.corporate, .grid-item-text.classic {
+        background-color: rgb(209,32,39);
+    }
+
+
+.news-and-events-title.trucking {
+    color: hsl(239, 44%, 29%);
+}
+
+.news-and-events-title.warehousing {
+    color: hsl(6, 65%, 28%);
+}
+
+.news-and-events-title.maintenance {
+    color: hsl(21, 78%, 53%);
+}
+
+.news-and-events-title.brokerage {
+    color: hsl(130, 42%, 38%);
+}
+
+.news-and-events-title.purple, .news-and-events-title.aviation {
+    color: #7e56c6;
+}
+
+.news-and-events-title.corporate, .news-and-events-title.classic {
+    color: rgb(209,32,39);
+}
+/*.detail-row-content img.img-grid-cell {
+    width: 100%;
+    max-width: 655px;
+}*/
+.detail-row-content p {
+    overflow-wrap: break-word;
+    text-align: left;
+    color: #000000;
+    line-height: 120%;
+}
+
+.detail-row-content .detail-row-text p {
+    overflow-wrap: anywhere;
+}
+
+.home-page-benefits-container.detail-row-content .img-grid-text-cell {
+    padding: 0 8% 0 8%;
+}
+
+.home-page-benefits-container.detail-row-content .img-grid-order:nth-child(2) {
+    transform: translateY(11%);
+}
+
+.home-page-benefits-container.detail-row-content .img-grid-order.blockquote:nth-child(4),
+.home-page-benefits-container.detail-row-content .img-grid-order.blockquote:nth-child(6),
+.home-page-benefits-container.detail-row-content .img-grid-order.blockquote:nth-child(8) {
+    transform: translateY(21%);
+}
+
+.home-page-benefits-container.detail-row-content .img-grid-order.copy:nth-child(4),
+.home-page-benefits-container.detail-row-content .img-grid-order.copy:nth-child(6),
+.home-page-benefits-container.detail-row-content .img-grid-order.copy:nth-child(8) {
+    transform: translateY(5%);
+}
+
+.home-page-benefits-container.detail-row-content .img-grid-text-cell.detail-row-1 {
+    transform: translateY(13%);
+}
+
+.detail-row-content .img-grid-cell-text.by, .detail-row-content .img-grid-cell-text.company {
+    text-align: right;
+    letter-spacing: 0px;
+    color: #4D4E56;
+    opacity: 0.8;
+    font-style: italic;
+    font-size: 14px;
+}
+
+.detail-row-content .img-grid-cell-text.by {
+    opacity: 1;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.embed-container {
+    position: relative;
+    overflow: hidden;
+    max-width: 100%;
+    height: 443px;
+    background-color: #000000;
+}
+
+    .embed-container embed, .embed-container iframe.iframe-video, .embed-container object {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+.grid-item-text a {
+    text-decoration: none;
+}
+
+.news-and-events-texts a {
+    text-decoration: none;
+}

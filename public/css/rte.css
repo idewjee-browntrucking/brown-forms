@@ -1,0 +1,25 @@
+
+
+
+
+
+
+/**umb_name:HeaderH2*/
+h2{}
+
+/**umb_name:HeaderH3*/
+h3{}
+
+/**umb_name:CustomParagraph*/
+p{}
+
+
+/**umb_name:NewsEventCopy*/
+.NewsEventCopy {
+    text-align: left;
+    letter-spacing: 0px;
+    color: #4D4E56;
+    opacity: 0.8;
+    font-size: 21px;
+    line-height: 140%;
+}
