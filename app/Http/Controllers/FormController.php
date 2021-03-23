@@ -5,6 +5,7 @@
     use App\Form;
     use Illuminate\Http\Request;
     use Mail;
+    use DB;
     
     class FormController extends Controller
     {
