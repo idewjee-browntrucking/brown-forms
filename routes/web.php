@@ -12,6 +12,9 @@
     | contains the "web" middleware group. Now create something great!
     |
     */
+    Route::get('/', function () {
+        return view('index');
+    });
     
     Route::get('/pay_correction', function () {
         return view('pay_correction');
