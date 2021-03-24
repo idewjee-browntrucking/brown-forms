@@ -21,7 +21,7 @@
             
             DB::connection('sqlsrv')->table('CVO_Entry_PTORequest')->insert([
                 'Typeof_PTO' => $request->type_of_pto,
-                'Number_Of_Hours' => $request->number_of_hours_requested,
+                'Number_Of_Days' => $request->number_of_hours_requested,
                 'Employee_Number' => $request->employee_number,
                 'Employee_Name' => $request->employee_name,
                 'Check_Date' => $request->what_check_date,
