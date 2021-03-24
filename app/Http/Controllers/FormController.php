@@ -54,7 +54,7 @@
                 'Additional_Information' => $request->additional_information,
                 'Employee_Name' => $request->employee_name,
                 'CVO_Dispatcher' => $request->cvos_dispatcher,
-                'CVO_Own_Truc' => $request->does_cvo_own_the_truck,
+                'CVO_Own_Truck' => $request->does_cvo_own_the_truck,
                 'Missing_Load_Number' => $request->missing_load_number,
                 'Biller_On_Account' => $request->biller_on_the_account,
                 'Who_Owns_Truck' => $request->if_no_who_owns_the_truck,
