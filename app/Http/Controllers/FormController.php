@@ -29,7 +29,7 @@
             
             Mail::send('emails.alert_pto', compact('response'), function ($message) use ($response) {
                 $message->subject('New Vacation Request');
-                $message->from('noreply@brown-forms.cgsdev.com', 'Brown Trucking Systems');
+                $message->from('infotech@browntrucking.com', 'Brown Trucking Forms');
                 $message->to('payroll@browntrucking.com');
                 $message->cc('steven.ash@sstech.us');
             });
@@ -62,7 +62,7 @@
             ]);
             Mail::send('emails.alert_pay_correction', compact('response'), function ($message) use ($response) {
                 $message->subject('New Pay Correction Request');
-                $message->from('noreply@brown-forms.cgsdev.com', 'Brown Trucking Systems');
+                $message->from('infotech@browntrucking.com', 'Brown Trucking Forms');
                 $message->to('payroll@browntrucking.com');
                 $message->cc('steven.ash@sstech.us');
             });
@@ -95,7 +95,7 @@
             
             Mail::send('emails.alert_separation_request', compact('response'), function ($message) use ($response) {
                 $message->subject('New Termination Request');
-                $message->from('noreply@brown-forms.cgsdev.com', 'Brown Trucking Systems');
+                $message->from('infotech@browntrucking.com', 'Brown Trucking Forms');
                 $message->to('payroll@browntrucking.com');
                 $message->cc('steven.ash@sstech.us');
             });
@@ -136,7 +136,7 @@
             
             Mail::send('emails.alert_cvo', compact('response'), function ($message) use ($response) {
                 $message->subject('New CVO Purchase Order Request Request');
-                $message->from('noreply@brown-forms.cgsdev.com', 'Brown Trucking Systems');
+                $message->from('infotech@browntrucking.com', 'Brown Trucking Forms');
                 $message->to('payroll@browntrucking.com');
                 $message->cc('steven.ash@sstech.us');
             });
