@@ -48,17 +48,17 @@
             $form->save();
             
             DB::connection('sqlsrv')->table('CVO_Entry_PayCorrection')->insert([
-                'Employee_Number' => $response->employee_number,
-                'Pay_Correction_Amount' => $response->pay_correction_amount,
-                'Reason_Missing_Pay' => $response->reason_for_missing_pay,
-                'Additional_Information' => $response->additional_information,
-                'Employee_Name' => $response->employee_name,
-                'CVO_Dispatcher' => $response->cvos_dispatcher,
-                'CVO_Own_Truc' => $response->does_cvo_own_the_truck,
-                'Missing_Load_Number' => $response->missing_load_number,
-                'Biller_On_Account' => $response->biller_on_the_account,
-                'Who_Owns_Truck' => $response->if_no_who_owns_the_truck,
-                'Requestor_Email' => $response->requesters_email,
+                'Employee_Number' => $request->employee_number,
+                'Pay_Correction_Amount' => $request->pay_correction_amount,
+                'Reason_Missing_Pay' => $request->reason_for_missing_pay,
+                'Additional_Information' => $request->additional_information,
+                'Employee_Name' => $request->employee_name,
+                'CVO_Dispatcher' => $request->cvos_dispatcher,
+                'CVO_Own_Truc' => $request->does_cvo_own_the_truck,
+                'Missing_Load_Number' => $request->missing_load_number,
+                'Biller_On_Account' => $request->biller_on_the_account,
+                'Who_Owns_Truck' => $request->if_no_who_owns_the_truck,
+                'Requestor_Email' => $request->requesters_email,
             ]);
             Mail::send('emails.alert_pay_correction', compact('response'), function ($message) use ($response) {
                 $message->subject('New Pay Correction Request');
