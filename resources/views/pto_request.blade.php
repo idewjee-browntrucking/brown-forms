@@ -26,12 +26,16 @@
                         <input type="text" name="employee_name" class="form-control" required="required" autocomplete="off">
                     </div>
                     <div class="col-md-4">
-                        <label for="number_of_hours_requested">Number of days requested:</label>
-                        <input type="text" name="number_of_hours_requested" class="form-control" required="required" autocomplete="off">
+                        <label for="start_date">Start Date</label>
+                        <input type="text" name="start_date" id="start_date" class="form-control datepicker" required="required" autocomplete="off">
+                    </div>
+                    <div class="col-md-4">
+                        <label for="end_date">End Date</label>
+                        <input type="text" name="end_date" id="end_date" class="form-control datepicker" required="required" autocomplete="off">
                     </div>
                     <div class="col-md-4">
                         <label for="what_check_date">Check date:</label>
-                        <input type="text" id="datepicker" name="what_check_date" class="form-control" required="required" autocomplete="off">
+                        <input type="text" name="what_check_date" id="what_check_date" class="form-control datepicker" required="required" autocomplete="off">
                     </div>
                     <div class="offset-md-4 col-md-4 pt-4">
                         <button class="btn btn-primary btn-block" type="submit"><i class="fa fa-check"></i> Submit Request</button>
@@ -41,7 +45,13 @@
         </form>
     </div>
     <script>
-        $('#datepicker').datepicker({
+        $('#what_check_date').datepicker({
+            uiLibrary: 'bootstrap4'
+        });
+        $('#start_date').datepicker({
+            uiLibrary: 'bootstrap4'
+        });
+        $('#end_date').datepicker({
             uiLibrary: 'bootstrap4'
         });
     </script>

@@ -22,17 +22,19 @@
             DB::connection('sqlsrv')->table('CVO_Entry_PTORequest')->insert([
                 'Typeof_PTO' => $request->type_of_pto,
                 'Number_Of_Days' => $request->number_of_hours_requested,
+                'Start_Date' => $request->start_date,
+                'End_Date' => $request->end_date,
                 'Employee_Number' => $request->employee_number,
                 'Employee_Name' => $request->employee_name,
                 'Check_Date' => $request->what_check_date,
             ]);
             
-            Mail::send('emails.alert_pto', compact('response'), function ($message) use ($response) {
-                $message->subject('New Vacation Request');
-                $message->from('infotech@browntrucking.com', 'Brown Trucking Forms');
-                $message->to('payroll@browntrucking.com');
-                $message->cc('steven.ash@sstech.us');
-            });
+//            Mail::send('emails.alert_pto', compact('response'), function ($message) use ($response) {
+//                $message->subject('New Vacation Request');
+//                $message->from('infotech@browntrucking.com', 'Brown Trucking Forms');
+//                $message->to('payroll@browntrucking.com');
+//                $message->cc('steven.ash@sstech.us');
+//            });
             
             return redirect('/thank_you');
         }
@@ -60,12 +62,12 @@
                 'Who_Owns_Truck' => $request->if_no_who_owns_the_truck,
                 'Requestor_Email' => $request->requesters_email,
             ]);
-            Mail::send('emails.alert_pay_correction', compact('response'), function ($message) use ($response) {
-                $message->subject('New Pay Correction Request');
-                $message->from('infotech@browntrucking.com', 'Brown Trucking Forms');
-                $message->to('payroll@browntrucking.com');
-                $message->cc('steven.ash@sstech.us');
-            });
+//            Mail::send('emails.alert_pay_correction', compact('response'), function ($message) use ($response) {
+//                $message->subject('New Pay Correction Request');
+//                $message->from('infotech@browntrucking.com', 'Brown Trucking Forms');
+//                $message->to('payroll@browntrucking.com');
+//                $message->cc('steven.ash@sstech.us');
+//            });
             
             return redirect('/thank_you');
         }
@@ -93,12 +95,12 @@
                 'Additional_Details' => $request->additional_separation_details,
             ]);
             
-            Mail::send('emails.alert_separation_request', compact('response'), function ($message) use ($response) {
-                $message->subject('New Termination Request');
-                $message->from('infotech@browntrucking.com', 'Brown Trucking Forms');
-                $message->to('payroll@browntrucking.com');
-                $message->cc('steven.ash@sstech.us');
-            });
+//            Mail::send('emails.alert_separation_request', compact('response'), function ($message) use ($response) {
+//                $message->subject('New Termination Request');
+//                $message->from('infotech@browntrucking.com', 'Brown Trucking Forms');
+//                $message->to('payroll@browntrucking.com');
+//                $message->cc('steven.ash@sstech.us');
+//            });
             
             return redirect('/thank_you');
         }
@@ -134,12 +136,12 @@
             
             ]);
             
-            Mail::send('emails.alert_cvo', compact('response'), function ($message) use ($response) {
-                $message->subject('New CVO Purchase Order Request Request');
-                $message->from('infotech@browntrucking.com', 'Brown Trucking Forms');
-                $message->to('payroll@browntrucking.com');
-                $message->cc('steven.ash@sstech.us');
-            });
+//            Mail::send('emails.alert_cvo', compact('response'), function ($message) use ($response) {
+//                $message->subject('New CVO Purchase Order Request Request');
+//                $message->from('infotech@browntrucking.com', 'Brown Trucking Forms');
+//                $message->to('payroll@browntrucking.com');
+//                $message->cc('steven.ash@sstech.us');
+//            });
             
             return redirect('/thank_you');
         }
