@@ -25,6 +25,18 @@
                         <input type="text" id="datepicker" name="last_day_worked" class="form-control" required="required" autocomplete="off">
                     </div>
                     <div class="col-md-4">
+                        <label for="owner_or_company">Is the CVO an owner operator or Company Driver:</label>
+                        <select type="text" name="equipment_type" class="form-control" required="required" autocomplete="off">
+                            <option value="">Please Select...</option>
+                            <option value="Owner Operator">Owner Operator</option>
+                            <option value="Company Driver">Company Driver</option>
+                        </select>
+                    </div>
+                    <div class="col-md-4">
+                        <label for="unit_number">The unit number (if an owner operator):</label>
+                        <input type="text" id="datepicker" name="last_day_worked" class="form-control" required="required" autocomplete="off">
+                    </div>
+                    <div class="col-md-4">
                         <label for="equipment_type">Equipment type:</label>
                         <select type="text" name="equipment_type" class="form-control" required="required" autocomplete="off">
                             <option value="">Please Select...</option>

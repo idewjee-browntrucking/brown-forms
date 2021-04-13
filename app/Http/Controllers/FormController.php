@@ -21,7 +21,7 @@
             
             DB::connection('sqlsrv')->table('CVO_Entry_PTORequest')->insert([
                 'Typeof_PTO' => $request->type_of_pto,
-                'Number_Of_Days' => $request->number_of_hours_requested,
+                'Number_Of_Days' => $request->number_of_days,
                 'Start_Date' => $request->start_date,
                 'End_Date' => $request->end_date,
                 'Employee_Number' => $request->employee_number,
@@ -86,6 +86,8 @@
                 'Manager_Name' => $request->managers_name,
                 'LastDay_work' => $request->last_day_worked,
                 'Tag_Removed' => $request->tag_removed,
+                'OwnerOrCompany' => $request->owner_or_company,
+                'UnitNumber' => $request->unit_number,
                 'Employee_Number' => $request->employee_number,
                 'Equipment_Type' => $request->equipment_type,
                 'FuelCard_Returned' => $request->fuel_card_returned,

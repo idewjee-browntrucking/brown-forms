@@ -26,6 +26,10 @@
                         <input type="text" name="employee_name" class="form-control" required="required" autocomplete="off">
                     </div>
                     <div class="col-md-4">
+                        <label for="start_date">Number of days requested:</label>
+                        <input type="text" name="number_of_days" i class="form-control" required="required" autocomplete="off">
+                    </div>
+                    <div class="col-md-4">
                         <label for="start_date">Start Date</label>
                         <input type="text" name="start_date" id="start_date" class="form-control datepicker" required="required" autocomplete="off">
                     </div>
