@@ -34,7 +34,7 @@
                     </div>
                     <div class="col-md-4">
                         <label for="unit_number">The unit number (if an owner operator):</label>
-                        <input type="text" id="datepicker" name="last_day_worked" class="form-control" required="required" autocomplete="off">
+                        <input type="text" id="datepicker" name="unit_number" class="form-control" required="required" autocomplete="off">
                     </div>
                     <div class="col-md-4">
                         <label for="equipment_type">Equipment type:</label>
