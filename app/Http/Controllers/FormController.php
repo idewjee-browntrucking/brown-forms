@@ -74,7 +74,7 @@
         
         public function process_separation_request(Request $request)
         {
-            $response = $request->all();
+            return $response = $request->all();
             
             $form = new Form();
             $form->form_name = 'CVO Purchase Order Request';
