@@ -118,7 +118,7 @@
             $form->save();
             
             DB::connection('sqlsrv')->table('CVO_Entry_PORequest')->insert([
-                'Employee_Number' => $request->xxx,
+                'Employee_Number' => $request->cvo_number,
                 'Terminal_Number' => $request->terminal_number,
                 'Safety_Violations' => $request->safety_violations,
                 'Current_Loan_Balance' => $request->current_loan_balance,
