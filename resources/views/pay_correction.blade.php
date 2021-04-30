@@ -34,7 +34,20 @@
                     </div>
                     <div class="col-md-4">
                         <label for="reason_for_missing_pay">Reason for missing pay:</label>
-                        <input type="text" name="reason_for_missing_pay" class="form-control" required="required" autocomplete="off">
+                        <select type="text" name="reason_for_missing_pay" class="form-control" required="required" autocomplete="off">
+                            <option value="">Please Select...</option>
+                            <option value="O1- Load not Complete by OPS">O1- Load not Complete by OPS</option>
+                            <option value="O6- OPS created JBT incorrectly">O6- OPS created JBT incorrectly</option>
+                            <option value="O7-OPS did not submit CVO vacation">O7-OPS did not submit CVO vacation</option>
+                            <option value="O2-OPS had wrong billing week">O2-OPS had wrong billing week</option>
+                            <option value="B1– Biller forgot to turn pay green">B1– Biller forgot to turn pay green</option>
+                            <option value="B3-Biller did not verify split pay">B3-Biller did not verify split pay</option>
+                            <option value="B4- Biller entered hourly pay incorrectly">B4- Biller entered hourly pay incorrectly</option>
+                            <option value="D1- CVO did not turn in ppwk on time">D1- CVO did not turn in ppwk on time</option>
+                            <option value="D5- CVO had incorrect info on ppwk">D5- CVO had incorrect info on ppwk</option>
+                            <option value="R1-Rating unable to verify rate for payroll">R1-Rating unable to verify rate for payroll</option>
+                            <option value="WTF Gremlins">WTF Gremlins</option>
+                        </select>
                     </div>
                     <div class="col-md-4">
                         <label for="does_cvo_own_the_truck">Does CVO own the truck:</label>
@@ -49,7 +62,7 @@
                         <input type="text" name="if_no_who_owns_the_truck" class="form-control">
                     </div>
                     <div class="col-md-4">
-                        <label for="additional_information">Additional information:</label>
+                        <label for="additional_information">Request Authorized By:</label>
                         <input type="text" name="additional_information" class="form-control" required="required" autocomplete="off">
                     </div>
                     <div class="col-md-4">
