@@ -26,7 +26,7 @@
                     </div>
                     <div class="col-md-4">
                         <label for="owner_or_company">Is the CVO an owner operator or Company Driver:</label>
-                        <select type="text" name="equipment_type" class="form-control" required="required" autocomplete="off">
+                        <select type="text" name="owner_or_company" class="form-control" required="required" autocomplete="off">
                             <option value="">Please Select...</option>
                             <option value="Owner Operator">Owner Operator</option>
                             <option value="Company Driver">Company Driver</option>
