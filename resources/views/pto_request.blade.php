@@ -18,6 +18,10 @@
                         </select>
                     </div>
                     <div class="col-md-4">
+                        <label for="employee_number">Requestor Email:</label>
+                        <input type="text" name="requestor_email" class="form-control" required="required" autocomplete="off">
+                    </div>
+                    <div class="col-md-4">
                         <label for="employee_number">Employee number:</label>
                         <input type="text" name="employee_number" class="form-control" required="required" autocomplete="off">
                     </div>

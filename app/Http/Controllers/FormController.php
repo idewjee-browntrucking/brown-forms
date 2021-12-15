@@ -26,6 +26,7 @@
                 'End_Date' => $request->end_date,
                 'Employee_Number' => $request->employee_number,
                 'Employee_Name' => $request->employee_name,
+                'Requestor_Email' => $request->requestor_email,
                 'Check_Date' => $request->what_check_date,
             ]);
             
