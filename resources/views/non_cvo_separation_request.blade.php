@@ -27,11 +27,11 @@
                     </div>
                     <div class="col-md-4">
                         <label for="effective_date">Effective Date:</label>
-                        <input type="date" name="effective_date" class="form-control datepicker" required="required" autocomplete="off">
+                        <input type="text" name="effective_date" class="form-control datepicker" required="required" autocomplete="off">
                     </div>
                     <div class="col-md-4">
                         <label for="recent_hire_date">Recent Hire Date:</label>
-                        <input type="date" name="recent_hire_date" class="form-control datepicker" required="required" autocomplete="off">
+                        <input type="text" name="recent_hire_date" class="form-control datepicker" required="required" autocomplete="off">
                     </div>
                     <div class="col-md-4">
                         <label for="manager_name">Manager's Name:</label>
