@@ -115,7 +115,7 @@
 
 //            print_r($reasons);
 
-            return view('forms.non_cvo_separation_request', compact('locations'));
+            return view('non_cvo_separation_request', compact('locations'));
         }
 
         public function process_non_cvo_separation_request(Request $request)
