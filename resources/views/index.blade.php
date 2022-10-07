@@ -16,6 +16,9 @@
                 <div class="col-md-6">
                     <h4><a href="/separation_request">Separation Request</a></h4>
                 </div>
+                <div class="col-md-6">
+                    <h4><a href="/non_cvo_separation_request">Non CVO Separation Request</a></h4>
+                </div>
             </div>
         </div>
     </div>
