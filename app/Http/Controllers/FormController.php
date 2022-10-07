@@ -137,9 +137,9 @@
                 'Emp_EntryManagerName' => $request->manager_name,
                 'Emp_EntryReason' => $request->reason_for_separation,
                 'Emp_EntryCreditCardReturn' => $request->credit_card_returned,
-                'EntryLapTopReturn' => $request->laptop_returned,
-                'EntryCellReturn' => $request->cell_phone_returned,
-                'EntryBadgeKeysReturn' => $request->badges_keys_returned,
+                'Emp_EntryLapTopReturn' => $request->laptop_returned,
+                'Emp_EntryCellReturn' => $request->cell_phone_returned,
+                'Emp_EntryBadgeKeysReturn' => $request->badges_keys_returned,
                 'Emp_EntrySeverance' => $request->severance,
                 'Emp_EntryAutoAllowance' => $request->auto_allowance,
             ]);
