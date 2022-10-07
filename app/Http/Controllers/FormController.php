@@ -113,7 +113,7 @@
             $locations = DB::connection('sqlsrv')->table('EMP_SeparationLocation')->get();
 //            $reasons = DB::connection('sqlsrv')->table('EMP_ReasonToSeparate')->get();
 
-            print_r($locations);
+            return $locations;
 //            print_r($reasons);
             die();
         }
