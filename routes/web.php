@@ -23,9 +23,7 @@
     Route::get('/separation_request', function () {
         return view('separation_request');
     });
-    Route::get('/non_cvo_separation_request', function () {
-        return view('non_cvo_separation_request');
-    });
+    Route::get('/non_cvo_separation_request', 'FormController@non_cvo_separation_request');
 
     Route::get('/pto_request', function () {
         return view('pto_request');

@@ -108,6 +108,11 @@
             return redirect('/thank_you');
         }
 
+        public function non_cvo_separation_request()
+        {
+            return $locations = DB::connection('sqlsrv')->table('CVO_Entry_Separation')->get();
+        }
+
         public function process_non_cvo_separation_request(Request $request)
         {
             $response = $request->all();
