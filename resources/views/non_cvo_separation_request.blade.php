@@ -27,15 +27,15 @@
                     </div>
                     <div class="col-md-4">
                         <label for="effective_date">Effective Date:</label>
-                        <input type="date" id="datepicker" name="effective_date" class="form-control" required="required" autocomplete="off">
+                        <input type="date" name="effective_date" class="form-control datepicker" required="required" autocomplete="off">
                     </div>
                     <div class="col-md-4">
                         <label for="recent_hire_date">Recent Hire Date:</label>
-                        <input type="date" id="datepicker" name="recent_hire_date" class="form-control" required="required" autocomplete="off">
+                        <input type="date" name="recent_hire_date" class="form-control datepicker" required="required" autocomplete="off">
                     </div>
                     <div class="col-md-4">
                         <label for="manager_name">Manager's Name:</label>
-                        <input type="text" id="datepicker" name="manager_name" class="form-control" required="required" autocomplete="off">
+                        <input type="text" name="manager_name" class="form-control" required="required" autocomplete="off">
                     </div>
                     <div class="col-md-4">
                         <label for="reason_for_separation">Reason for Separation:</label>
@@ -109,7 +109,7 @@
         </form>
     </div>
     <script>
-        $('#datepicker').datepicker({
+        $('.datepicker').datepicker({
             uiLibrary: 'bootstrap4'
         });
     </script>
