@@ -113,12 +113,9 @@
             $locations = DB::connection('sqlsrv')->table('EMP_SeparationLocation')->get();
 //            $reasons = DB::connection('sqlsrv')->table('EMP_ReasonToSeparate')->get();
 
-            foreach ($locations as $location) {
-                return $location->EMP_SeparationLocation;
-            }
-            return $locations;
 //            print_r($reasons);
-            die();
+
+            return view('forms.non_cvo_separation_request', compact('locations'));
         }
 
         public function process_non_cvo_separation_request(Request $request)

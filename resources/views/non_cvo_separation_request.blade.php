@@ -20,8 +20,9 @@
                         <label for="division_location">Division and Location:</label>
                         <select type="text" name="division_location" class="form-control" required="required" autocomplete="off">
                             <option value="">Please Select...</option>
-                            <option value="Owner Operator">Owner Operator</option>
-                            <option value="Company Driver">Company Driver</option>
+                            @foreach ($locations as $location)
+                                <option value="{{ $location->EMP_SeparationLocation }}">{{ $location->EMP_SeparationLocation }}</option>
+                            @endforeach
                         </select>
                     </div>
                     <div class="col-md-4">
