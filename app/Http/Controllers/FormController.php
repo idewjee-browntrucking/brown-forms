@@ -113,6 +113,9 @@
             $locations = DB::connection('sqlsrv')->table('EMP_SeparationLocation')->get();
 //            $reasons = DB::connection('sqlsrv')->table('EMP_ReasonToSeparate')->get();
 
+            foreach ($locations as $location) {
+                return $location->EMP_SeparationLocation;
+            }
             return $locations;
 //            print_r($reasons);
             die();
