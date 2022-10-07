@@ -110,7 +110,12 @@
 
         public function non_cvo_separation_request()
         {
-            return $locations = DB::connection('sqlsrv')->table('CVO_Entry_Separation')->get();
+            $locations = DB::connection('sqlsrv')->table('EMP_SeparationLocation')->get();
+            $reasons = DB::connection('sqlsrv')->table('EMP_ReasonToSeparate')->get();
+
+            print_r($locations);
+            print_r($reasons);
+            die();
         }
 
         public function process_non_cvo_separation_request(Request $request)
