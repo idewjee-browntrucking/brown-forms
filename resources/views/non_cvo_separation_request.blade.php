@@ -41,10 +41,9 @@
                         <label for="reason_for_separation">Reason for Separation:</label>
                         <select type="text" name="reason_for_separation" class="form-control" required="required" autocomplete="off">
                             <option value="">Please Select...</option>
-                            <option value="Van">Van</option>
-                            <option value="Tanker">Tanker</option>
-                            <option value="Flatbed">Flatbed</option>
-                            <option value="Refer">Refer</option>
+                            @foreach ($reasons as $reason)
+                                <option value="{{ $reason->EMP_ReasonToSeparate }}">{{ $reason->EMP_ReasonToSeparate }}</option>
+                            @endforeach
                         </select>
                     </div>
                     <div class="col-md-4">
