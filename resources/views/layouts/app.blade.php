@@ -17,14 +17,6 @@
         <div class="col-12">
             <img src="https://www.truckdriverssalary.com/wp-content/uploads/2019/05/brown-trucking.png" width="300px">
         </div>
-        <div class="col-12">
-            <img src="/images/BFleetlogo.png" width="20%">
-            <img src="/images/BIntegratedlogo.png" width="20%">
-            <img src="/images/BLogisticslogo.png" width="20%">
-            <img src="/images/BTruckinglogo.png" width="20%">
-            <img src="/images/BWestlogo.png" width="20%">
-        </div>
-
     </div>
 </div>
 @yield('content')
