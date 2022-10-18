@@ -1,11 +1,11 @@
 @extends('layouts.app')
 @section('content')
     <div class="col-12">
-        <img src="/images/BFleetlogo.png" width="20%">
-        <img src="/images/BIntegratedlogo.png" width="20%">
-        <img src="/images/BLogisticslogo.png" width="20%">
-        <img src="/images/BTrucklogo.png" width="20%">
-        <img src="/images/BWestlogo.png" width="20%">
+        <img src="/images/BFleetlogo.png" style="max-width:20%">
+        <img src="/images/BIntegratedlogo.png" style="max-width:20%">
+        <img src="/images/BLogisticslogo.png" style="max-width:20%">
+        <img src="/images/BTrucklogo.png" style="max-width:20%">
+        <img src="/images/BWestlogo.png" style="max-width:20%">
     </div>
     <div class="container">
 
