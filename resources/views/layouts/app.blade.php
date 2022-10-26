@@ -12,13 +12,7 @@
 
 </head>
 <body>
-<div class="col-md-12 p-4">
-    <div class="text-center">
-        <div class="col-12">
-            <img src="https://www.truckdriverssalary.com/wp-content/uploads/2019/05/brown-trucking.png" width="300px">
-        </div>
-    </div>
-</div>
+
 @yield('content')
 
 </body>
