@@ -22,7 +22,7 @@
                 <div class="col-md-6">
                     <label>Office/Warehouse/Fleet Maintenance Employees</label>
                     <hr>
-                    <h4><a href="/non_cvo_separation_request">Office Separation Request</a></h4>
+                    <h4><a href="/non_cvo_separation_request">Office/Warehouse/Fleet Maintenance Separation Request</a></h4>
                 </div>
             </div>
         </div>
