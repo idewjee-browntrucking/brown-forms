@@ -3,12 +3,12 @@
 
     <div class="container">
         <div class="col-12 text-center">
-            <img src="/images/BAviationlogo.png" style="max-width:19%">
-            <img src="/images/BFleetlogo.png" style="max-width:19%">
-            <img src="/images/BIntegratedlogo.png" style="max-width:19%">
-            <img src="/images/BLogisticslogo.png" style="max-width:19%">
-            <img src="/images/BTrucklogo.png" style="max-width:19%">
-            <img src="/images/BWestlogo.png" style="max-width:19%">
+            <img src="/images/BAviationlogo.png" style="max-width:16%">
+            <img src="/images/BFleetlogo.png" style="max-width:16%">
+            <img src="/images/BIntegratedlogo.png" style="max-width:16%">
+            <img src="/images/BLogisticslogo.png" style="max-width:16%">
+            <img src="/images/BTrucklogo.png" style="max-width:16%">
+            <img src="/images/BWestlogo.png" style="max-width:16%">
         </div>
         <div class="col-md-12 text-center">
             <h2>Separation Request</h2>
