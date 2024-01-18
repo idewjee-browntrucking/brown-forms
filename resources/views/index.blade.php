@@ -12,7 +12,7 @@
             <h2>Please select one of the following forms:</h2>
             <div class="row">
                 <div class="col-md-6">
-                    <label>CVO Requests</label>
+                    <label>CVO Requests </label>
                     <hr>
                     <h4><a href="/cvo_purchase_order_request">CVO Purchase Order Request</a></h4><br>
                     <h4><a href="/pto_request">PTO Request</a></h4><br>
@@ -23,6 +23,7 @@
                     <label>Office/Warehouse/Fleet Maintenance Employees</label>
                     <hr>
                     <h4><a href="/non_cvo_separation_request">Office/Warehouse/Fleet Maintenance Separation Request</a></h4>
+                    <h4><a href="/user_select">HR Operations</a></h4>
                 </div>
             </div>
         </div>

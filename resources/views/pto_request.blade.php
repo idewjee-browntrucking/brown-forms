@@ -61,13 +61,13 @@
     </div>
     <script>
         $('#what_check_date').datepicker({
-            uiLibrary: 'bootstrap4'
+            uiLibrary: 'bootstrap5'
         });
         $('#start_date').datepicker({
-            uiLibrary: 'bootstrap4'
+            uiLibrary: 'bootstrap5'
         });
         $('#end_date').datepicker({
-            uiLibrary: 'bootstrap4'
+            uiLibrary: 'bootstrap5'
         });
     </script>
 @endsection

@@ -81,6 +81,10 @@
                         </select>
                     </div>
                     <div class="col-md-4">
+                        <label for="separation_date">Separation Date:</label>
+                        <input type="text" id="separation_date" name="separation_date" class="form-control" required="required" autocomplete="off">
+                    </div>
+                    <div class="col-md-4">
                         <label for="reason_for_separation">Reason for separation:</label>
                         <select type="text" name="reason_for_separation" class="form-control" required="required" autocomplete="off">
                             <option value="">Please Select...</option>
@@ -112,6 +116,9 @@
     </div>
     <script>
         $('#datepicker').datepicker({
+            uiLibrary: 'bootstrap4'
+        });
+        $('#separation_date').datepicker({
             uiLibrary: 'bootstrap4'
         });
     </script>
